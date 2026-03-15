@@ -77,6 +77,14 @@ Active Learning Sciences · Learning Equality · UNICEF · World Bank · GIZ · 
 
 ---
 
+## 🌱 Beyond Work
+
+- 🏃 On a running streak approaching 500 days — and counting
+- 🎥 Dabble in making YouTube videos
+- 🍜 Passionate food lover — always hunting for the next great meal
+
+---
+
 ## 📫 Let's Connect
 
 If you're working on learning design, education technology, curriculum development, or AI-integrated learning projects, I'd love to connect and collaborate.
